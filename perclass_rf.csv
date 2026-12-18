@@ -1,0 +1,17 @@
+class_id,source,support,precision,recall,f1,predicted_count
+0,AOC_youm7_comments,227401,0.5914906370945673,0.9980255143996728,0.7427703666854307,383695
+1,AOC_youm7_articles,113583,0.9603660901264252,0.10901279240731447,0.19579999367468925,12893
+2,Habibi Corpus,19605,0.0,0.0,0.0,0
+3,Arabic Political Tweets,17863,0.0,0.0,0.0,0
+4,Arabic Egyptian tweets,7884,0.0,0.0,0.0,0
+5,TaghreedT,2247,0.0,0.0,0.0,0
+6,ar_arz_wiki_corpus,1726,1.0,0.0017381228273464658,0.0034702139965297855,3
+7,SADID,1681,0.0,0.0,0.0,0
+8,ArabicReddit,1420,0.0,0.0,0.0,0
+9,Callhome Corpus,1391,0.0,0.0,0.0,0
+10,DART,1117,0.0,0.0,0.0,0
+11,Topic_Extraction_Telecom,249,0.0,0.0,0.0,0
+12,Topic_Extraction_Sports,180,0.0,0.0,0.0,0
+13,Topic_Extraction_News,107,0.0,0.0,0.0,0
+14,QCRI,71,0.0,0.0,0.0,0
+15,Topic_Extraction_Tweet,66,0.0,0.0,0.0,0

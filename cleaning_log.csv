@@ -1,0 +1,7 @@
+step,rows_remaining,removed,pct_of_raw
+raw,3312395,0,100.0
+drop nulls,3311701,694,99.98
+drop empty after cleaning,3307925,3776,99.87
+drop < 3 words,2965276,342649,89.52
+drop non-Arabic (<50%),2939133,26143,88.73
+drop exact duplicates,2283623,655510,68.94

@@ -1,0 +1,19 @@
+file,rows,year,share_%
+10.SADID,8988,2020.0,0.27
+11.DART,5888,2018.0,0.18
+12.Callhome,9636,2014.0,0.29
+2.Egyptian Tweets,40001,2019.0,1.21
+3.TaghreedT,13739,2021.0,0.41
+5.Habibi,139161,2019.0,4.2
+6.Political Tweets,431451,2019.0,13.03
+7.Reddit,10128,2021.0,0.31
+8.Arabic_Egyptian_Wikipedia,9126,2017.0,0.28
+9.QCRI,349,2018.0,0.01
+AOC_subtitles_authors,564853,,17.05
+AOC_youm7_articles,688549,2010.0,20.79
+AOC_youm7_comments,1048575,2010.0,31.66
+RestOf_AOC_youm7_comments,333224,2010.0,10.06
+TE_News,2255,2019.0,0.07
+TE_Sports,2051,2019.0,0.06
+TE_Telecom,2357,2019.0,0.07
+TE_Tweets,2064,2019.0,0.06
