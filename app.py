@@ -2,7 +2,7 @@ import json, numpy as np, pandas as pd, plotly.express as px, plotly.graph_objec
 from pathlib import Path
 from predictor import Predictor
 
-D = Path(__file__).parent / "data"
+D = Path(__file__).parent
 st.set_page_config(page_title="Egyptian-Arabic Corpus Dashboard", page_icon="📊", layout="wide")
 
 @st.cache_data
