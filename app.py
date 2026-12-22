@@ -166,7 +166,7 @@ else:
     P = predictor(); smp = csv("lr_predictions_sample.csv")
     if "txt" not in st.session_state: st.session_state.txt = ""
     c1, c2 = st.columns([3, 1])
-       with c2:
+    with c2:
         pick = st.selectbox("Example from class", ["Any class"] + labels[:9])
         if st.button("Load random example"):
             pool = smp if pick == "Any class" else smp[smp.Source == pick]
