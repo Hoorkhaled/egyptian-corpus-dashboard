@@ -166,10 +166,15 @@ else:
     P = predictor(); smp = csv("lr_predictions_sample.csv")
     if "txt" not in st.session_state: st.session_state.txt = ""
     c1, c2 = st.columns([3, 1])
-    with c2:
-        pick = st.selectbox("Example from class", [""] + labels[:9])
-        if st.button("Load random example") and pick:
-            st.session_state.txt = smp[smp.Source == pick].sample(1).clean_text.iloc[0]
+       with c2:
+        pick = st.selectbox("Example from class", ["Any class"] + labels[:9])
+        if st.button("Load random example"):
+            pool = smp if pick == "Any class" else smp[smp.Source == pick]
+            pool = pool.dropna(subset=["clean_text"])
+            if pool.empty:
+                st.warning("No saved examples for this class.")
+            else:
+                st.session_state.txt = pool.sample(1).clean_text.iloc[0]
     txt = c1.text_area("Arabic text", key="txt", height=140, placeholder="اكتب نص بالعربي أو بالمصري هنا…")
     if st.button("Classify", type="primary"):
         r = P.predict(txt)
